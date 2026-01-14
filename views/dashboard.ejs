@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Особистий кабінет</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <style>
+        .dark { background-color: #333; color: white; }
+        .light { background-color: white; color: black; }
+        a { text-decoration: none; color: cornflowerblue}
+
+    </style>
+</head>
+<body class="<%= theme %>">
+    <h1>Привіт, <%= user.name %>!</h1>
+    <p>Це твій захищений кабінет.</p>
+    
+    <ul>
+        <li>Твій ID: <%= user.id %></li>
+    </ul>
+
+    <hr>
+    <a href="/">На головну</a> | 
+    <a href="/logout">Вийти з аккаунту</a>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Головна сторінка</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <style>
+        .dark { background-color: #333; color: white; }
+        .light { background-color: white; color: black; }
+        a { text-decoration: none; color: cornflowerblue}
+    </style>
+</head>
+<body class="<%= theme %>">
+    <h1>Налаштування користувача</h1>
+
+    <form action="/set-theme" method="POST">
+        <button name="theme" value="light">Світла тема</button>
+        <button name="theme" value="dark">Темна тема</button>
+    </form>
+
+    <hr>
+    <h2>Авторизація (JWT)</h2>
+    <form action="/login" method="POST">
+        <button type="submit">Увійти в кабінет</button>
+    </form>
+    <br>
+    <a href="/dashboard">Перейти в захищений кабінет</a>
+</body>
+</html>
